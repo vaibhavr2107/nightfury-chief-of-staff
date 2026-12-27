@@ -2,6 +2,10 @@
 
 A personal agent that lives on a Fly.io Sprite, built for Fly.io Hack-mas 2026.
 
+**Live demo:** https://nightfury-chief-of-staff-canqd.sprites.app
+**Code:** https://github.com/vaibhavr2107/nightfury-chief-of-staff
+**Topics:** ai-agent, fly-io, sprites, pinecone, hackathon, personal-agent, python, rag, llm
+
 It answers questions from my own notes — hackathon deadlines and approval
 status, weekly priorities, plant care, health plan — with citations, refuses
 to invent facts that are not in the notes, and proposes actions while asking
